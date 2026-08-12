@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Pair Information Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section id="start-screen" class="screen">
+      <h1>Pair Information Game</h1>
+      <p class="lead">Person A または Person B を選んでください。</p>
+      <div class="role-buttons">
+        <button class="role-button" data-role="A">Person A</button>
+        <button class="role-button" data-role="B">Person B</button>
+      </div>
+      <p id="load-status" class="status">問題データを読み込んでいます…</p>
+    </section>
+
+    <section id="game-screen" class="screen hidden">
+      <header class="game-header">
+        <span id="role-label" class="role-label"></span>
+        <span id="question-label" class="question-label"></span>
+      </header>
+
+      <div id="instruction" class="instruction"></div>
+      <div id="content" class="content"></div>
+
+      <div id="feedback" class="feedback hidden"></div>
+
+      <nav class="controls">
+        <button id="back-button" class="secondary-button">戻る</button>
+        <button id="next-button" class="primary-button">次へ</button>
+      </nav>
+    </section>
+
+    <section id="finish-screen" class="screen hidden">
+      <h1>終了</h1>
+      <p>すべての問題が終わりました。</p>
+      <button id="restart-button" class="primary-button">最初に戻る</button>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

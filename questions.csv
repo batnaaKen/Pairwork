@@ -1,0 +1,7 @@
+id,responder,A_info,B_info,choice1,choice2,answer
+1,A,"","","I went to the library yesterday.","I went to the park yesterday.",1
+2,B,"She bought something that she can use for writing.","","She bought a notebook.","She bought a bicycle.",1
+3,A,"","He plays a sport with a ball and his feet.","He plays tennis after school.","He plays soccer after school.",2
+4,B,"They visited a place where people can see many animals.","","They visited the zoo.","They visited the station.",1
+5,A,"","The weather was rainy, so he took something to keep himself dry.","He took an umbrella.","He took sunglasses.",1
+6,B,"She went to a place where students borrow books.","","She went to the library.","She went to the supermarket.",1
